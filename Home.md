@@ -21,12 +21,3 @@ Fraud detection is an important application of machine learning in the financial
 ### [Outputs](https://github.com/AllieUbisse/Fraud_Detection/tree/master/outputs)
 - reusable model saved in **Pickle** format from 1st to final version 
 ----------------
-## License:
-[MIT](https://github.com/AllieUbisse/Fraud_Detection/blob/master/LICENSE)
-
-## Credits: 
- data source: [Zindi](https://zindi.africa/competitions/xente-fraud-detection-challenge)
-
- research papers & Articles: 
-- [if any 3]()
-- [if any 2]()
