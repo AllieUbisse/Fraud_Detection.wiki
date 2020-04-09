@@ -10,6 +10,20 @@ Fraud detection is an important application of machine learning in the financial
 1. Accurately classify the fraudulent transactions.
 2. Create a machine learning model to detect fraudulent transactions.
 
+## Libraries & technologies:
+### Python libraries version 3.x
+- Pandas ==
+- Numpy ==
+- Matplotlib==
+- seaborn==
+- sklearn==
+
+### technologies
+- Git & Github _(code deployment and version control)_
+- Microsoft Azure _(Data science Virtual machine: 6 cpus, 54GB ram, 6 GPU)_
+- Google-Colab _(code preparation)_
+- Trello _(Agile Project management)_
+ 
 ## important Directories' description
 -----------------
 ### [Datasets](https://github.com/AllieUbisse/Fraud_Detection/tree/master/datasets)
