@@ -5,5 +5,4 @@
  data source: [Zindi](https://zindi.africa/competitions/xente-fraud-detection-challenge)
 
  research papers & Articles: 
-- [if any 3]()
-- [if any 2]()
+-  [View References](https://github.com/AllieUbisse/Fraud_Detection/wiki/8.-References)
